@@ -27,6 +27,7 @@ AWS Audit Manager
 AWS Auto Scaling
 AWS B2B Data Interchange
 AWS Backup
+AWS Backup External
 AWS Backup Gateway
 AWS Backup Search
 AWS Backup storage
@@ -115,6 +116,7 @@ AWS Firewall Manager
 AWS Free Tier
 AWS Global Accelerator
 AWS Glue
+AWS Glue Data Catalog
 AWS Glue DataBrew
 AWS Ground Station
 AWS Health APIs and Notifications
@@ -122,6 +124,7 @@ AWS HealthImaging
 AWS HealthLake
 AWS HealthOmics
 AWS IAM Access Analyzer
+AWS IAM CredentialBroker
 AWS IAM Identity Center
 AWS IAM Identity Center OIDC service
 AWS IAM Identity Center directory
@@ -339,6 +342,7 @@ Amazon Elastic Container Registry
 Amazon Elastic Container Registry Public
 Amazon Elastic Container Service
 Amazon Elastic File System
+Amazon Elastic File System Endpoint
 Amazon Elastic Kubernetes Service
 Amazon Elastic MapReduce
 Amazon Elastic Transcoder
@@ -439,6 +443,7 @@ Amazon Route 53 Resolver
 Amazon S3
 Amazon S3 Express
 Amazon S3 Files
+Amazon S3 Files Endpoint
 Amazon S3 Glacier
 Amazon S3 Object Lambda
 Amazon S3 Tables
