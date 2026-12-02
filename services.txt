@@ -70,6 +70,7 @@ AWS Config
 AWS Connector Service
 AWS Console Mobile App
 AWS Consolidated Billing
+AWS Context
 AWS Continuum
 AWS Control Catalog
 AWS Control Tower
@@ -118,6 +119,7 @@ AWS Global Accelerator
 AWS Glue
 AWS Glue Data Catalog
 AWS Glue DataBrew
+AWS Greenlight
 AWS Ground Station
 AWS Health APIs and Notifications
 AWS HealthImaging
