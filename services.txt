@@ -112,7 +112,6 @@ AWS End User Messaging SMS and Voice V2
 AWS End User Messaging Social
 AWS Entity Resolution
 AWS Fault Injection Service
-AWS FinOps Agent
 AWS Firewall Manager
 AWS Free Tier
 AWS Global Accelerator
@@ -187,6 +186,7 @@ AWS Network Firewall
 AWS Network Manager
 AWS Network Manager Chat
 AWS Network Security Manager
+AWS Ops Agent for FinOps
 AWS OpsWorks
 AWS OpsWorks Configuration Management
 AWS Organizations
