@@ -23766,6 +23766,7 @@
                 "GetReviewTemplateLensReview",
                 "GetWorkload",
                 "ImportLens",
+                "ListAgentContextSuggestions",
                 "ListAgentContexts",
                 "ListAgentGoals",
                 "ListAgentOrganizationalReports",
