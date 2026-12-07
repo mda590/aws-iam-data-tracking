@@ -1569,14 +1569,6 @@
             ],
             "HasResource": false
         },
-        "AWS Marketplace Procurement Systems Integration": {
-            "StringPrefix": "aws-marketplace",
-            "Actions": [
-                "DescribeProcurementSystemConfiguration",
-                "PutProcurementSystemConfiguration"
-            ],
-            "HasResource": false
-        },
         "AWS Marketplace Private Marketplace": {
             "StringPrefix": "aws-marketplace",
             "Actions": [
@@ -1776,6 +1768,16 @@
                 "aws-marketplace:AgreementType",
                 "aws-marketplace:PartyType",
                 "aws-marketplace:ProductId"
+            ],
+            "HasResource": false
+        },
+        "AWS Marketplace Procurement System Integration": {
+            "StringPrefix": "aws-marketplace",
+            "Actions": [
+                "DescribeProcurementSystemConfiguration",
+                "PreparePunchoutOrder",
+                "PutProcurementSystemConfiguration",
+                "ResolvePunchoutConnection"
             ],
             "HasResource": false
         },
@@ -19830,6 +19832,7 @@
                 "GetBenefit",
                 "GetBenefitAllocation",
                 "GetBenefitApplication",
+                "GetBenefitQualification",
                 "GetBusinessPlan",
                 "GetBusinessPlanAttachment",
                 "GetBusinessPlanAttachmentImportTask",

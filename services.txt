@@ -172,7 +172,7 @@ AWS Marketplace Image Building Service
 AWS Marketplace Management Portal
 AWS Marketplace Metering Service
 AWS Marketplace Private Marketplace
-AWS Marketplace Procurement Systems Integration
+AWS Marketplace Procurement System Integration
 AWS Marketplace Reporting
 AWS Marketplace Seller Reporting
 AWS Marketplace Vendor Insights
