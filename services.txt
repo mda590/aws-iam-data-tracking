@@ -47,6 +47,7 @@ AWS Chatbot
 AWS Clean Rooms
 AWS Clean Rooms ML
 AWS Cloud Control API
+AWS Cloud Extensions
 AWS Cloud Map
 AWS Cloud9
 AWS CloudFormation
