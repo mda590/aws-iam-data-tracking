@@ -1,6 +1,7 @@
 AWS API Portal
 AWS Abuse Signal API
 AWS Account Management
+AWS Account Resolution Center
 AWS Action Recommendations
 AWS Activate
 AWS Agent Registry
