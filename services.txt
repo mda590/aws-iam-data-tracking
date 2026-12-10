@@ -127,6 +127,8 @@ AWS HealthImaging
 AWS HealthLake
 AWS HealthOmics
 AWS IAM Access Analyzer
+AWS IAM CODA
+AWS IAM CODA Access
 AWS IAM CredentialBroker
 AWS IAM Identity Center
 AWS IAM Identity Center OIDC service
