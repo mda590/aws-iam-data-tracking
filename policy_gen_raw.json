@@ -14595,7 +14595,8 @@
                 "UpdateVariantStore",
                 "UpdateWorkflow",
                 "UpdateWorkflowVersion",
-                "UploadReadSetPart"
+                "UploadReadSetPart",
+                "UseConfiguration"
             ],
             "ARNFormat": "arn:aws:omics:${Region}:${Account}:${ResourceType}/${ResourcePath}",
             "ARNRegex": "^arn:aws:omics:${Region}:${Account}?:${ResourceType}/.+?",
@@ -21391,6 +21392,7 @@
                 "DeleteDataset",
                 "DeleteGateway",
                 "DeletePipeline",
+                "DeletePipelineExecutionArtifacts",
                 "DeletePortal",
                 "DeleteProject",
                 "DeleteTask",
@@ -21479,6 +21481,7 @@
                 "PutDefaultEncryptionConfiguration",
                 "PutLoggingOptions",
                 "PutStorageConfiguration",
+                "RedrivePipelineExecution",
                 "StartPipelineExecution",
                 "StartQuery",
                 "StartSearch",
