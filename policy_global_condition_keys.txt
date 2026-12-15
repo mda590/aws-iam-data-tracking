@@ -5,6 +5,11 @@ aws:CalledViaAWSMCP
 aws:CalledViaFirst
 aws:CalledViaLast
 aws:ChatbotSourceArn
+aws:CodaDelegationArn
+aws:CodaOperator
+aws:CodaOperatorDepartment
+aws:CodaOperatorEntity
+aws:CodaOperatorTeam
 aws:CurrentTime
 aws:Ec2InstanceSourcePrivateIPv4
 aws:Ec2InstanceSourceVpc
