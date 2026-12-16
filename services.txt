@@ -12,6 +12,7 @@ AWS Amplify Gen 3
 AWS Amplify UI Builder
 AWS App Mesh
 AWS App Mesh Preview
+AWS App Monetization
 AWS App Runner
 AWS App Studio
 AWS App2Container
