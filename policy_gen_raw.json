@@ -8871,6 +8871,7 @@
                 "GetInvoiceUnit",
                 "GetProcurementPortalPreference",
                 "ListInvoiceCorrections",
+                "ListInvoiceLineItems",
                 "ListInvoiceSummaries",
                 "ListInvoiceUnits",
                 "ListProcurementPortalPreferences",
@@ -8892,7 +8893,8 @@
             "conditionKeys": [
                 "aws:RequestTag/${TagKey}",
                 "aws:ResourceTag/${TagKey}",
-                "aws:TagKeys"
+                "aws:TagKeys",
+                "invoicing:ContractId"
             ],
             "HasResource": true
         },
@@ -18832,6 +18834,7 @@
                 "sagemaker:ModelArn",
                 "sagemaker:ModelLifeCycle:Stage",
                 "sagemaker:ModelLifeCycle:StageStatus",
+                "sagemaker:ModelMonitorJobDefinitionName",
                 "sagemaker:NetworkIsolation",
                 "sagemaker:NotebookInstanceLifecycleConfigArns",
                 "sagemaker:OutputKmsKey",
@@ -20617,6 +20620,7 @@
                 "TagUser",
                 "TagWorkloadIdentityProvider",
                 "TagWorkloadIdentityTemplate",
+                "TestRequestAuthorizationPolicies",
                 "UntagInstanceProfile",
                 "UntagMFADevice",
                 "UntagOpenIDConnectProvider",
