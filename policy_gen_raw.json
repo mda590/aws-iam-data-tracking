@@ -10460,8 +10460,7 @@
             "conditionKeys": [
                 "aws:RequestTag/${TagKey}",
                 "aws:ResourceTag/${TagKey}",
-                "aws:TagKeys",
-                "ecr-public:ResourceTag/${TagKey}"
+                "aws:TagKeys"
             ],
             "HasResource": true
         },
