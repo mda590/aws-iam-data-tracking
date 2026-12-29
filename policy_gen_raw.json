@@ -21849,6 +21849,7 @@
                 "ModifyStreamingProperties",
                 "ModifyWorkspaceAccessProperties",
                 "ModifyWorkspaceCreationProperties",
+                "ModifyWorkspaceIamProperties",
                 "ModifyWorkspaceProperties",
                 "ModifyWorkspaceState",
                 "Personalization",
@@ -22909,6 +22910,7 @@
                 "UntagResource",
                 "UpdateCluster",
                 "UpdateClusterRecoveryConfiguration",
+                "UpdateClusterVersions",
                 "UpdateStream"
             ],
             "ARNFormat": "arn:aws:dsql:${Region}:${Account}:${ResourceType}/${ResourcePath}",
